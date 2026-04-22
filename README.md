@@ -8,5 +8,6 @@ This is my experience in the [book](https://raytracing.github.io/books/RayTracin
     ./output
 
 You need ppm viewer,
-This is the output:
-![Should be here!](example.png)
+
+> Example:
+![output!](example.png)
